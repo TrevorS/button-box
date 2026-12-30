@@ -2,7 +2,7 @@
 
 A cozy iPhone puzzle game about buttons and cross stitch, built as a web app you add to the Home Screen.
 
-**Play it:** open the site in Safari on an iPhone, then Share > Add to Home Screen. After the first visit it works offline, and progress is kept on that phone.
+**Play it:** open https://trevors.github.io/button-box/ in Safari on an iPhone, then Share > Add to Home Screen. After the first visit it works offline, and progress is kept on that phone.
 
 **Every push to `main` goes live.** `.github/workflows/pages.yml` builds `dist/` and puts it on GitHub Pages. This needs Settings > Pages > Source set to **GitHub Actions**. Phones pick up a new version the second time the app is opened.
 
